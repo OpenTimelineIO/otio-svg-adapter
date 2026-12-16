@@ -1148,8 +1148,7 @@ def _draw_clip(clip, svg_writer, extra_data=()):
         url_text = rf"{media_ref.abstract_target_url(seq_range)}"
         draw_url = True
 
-    elif hasattr(media_ref, "target_url"):
-        if media_ref.target_url is not None:
+    elif hasattr(media_ref, "target_url") and media_ref.target_url is not None:
             url_text = rf"{media_ref.target_url}"
             draw_url = True
 
